@@ -1,0 +1,11 @@
+# Cloudflare Workers static assets yönlendirmeleri (vercel.json'daki redirects'in karşılığı, 2026-12-12)
+/demos/easing-visualizer /demos/spring-lab 301
+/demos/audio-spectrum /demos/audio-reactive 301
+/demos/aurora-borealis /lab 301
+/demos/digital-rain /lab 301
+/demos/gravity-field /lab 301
+/demos/holographic-ui /lab 301
+/demos/neural-interface /lab 301
+/demos/parallax-stars /lab 301
+/demos/shader-playground /lab 301
+/demos/template /lab 301

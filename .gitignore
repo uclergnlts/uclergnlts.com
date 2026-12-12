@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 dist/
+
+# Cloudflare Workers (wrangler yerel durumu)
+.wrangler/

@@ -1,0 +1,19 @@
+# Cloudflare Workers static assets başlıkları (vercel.json'daki headers'ın karşılığı, 2026-12-12)
+/fonts/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/me/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/projects/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/lab/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/appati/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/og/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/previews/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+https://:subdomain.workers.dev/*
+  X-Robots-Tag: noindex

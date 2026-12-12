@@ -1,0 +1,14 @@
+// Cloudflare Workers yayını (2026-12-12): Vercel Hobby takımı durdurulunca ücretsiz yayın yeri.
+// Site düz Vite statik çıktısıdır; dist/ Workers static assets olarak sunulur, Worker kodu yoktur.
+// Yönlendirmeler public/_redirects, önbellek başlıkları public/_headers içinde (vercel.json'ın karşılıkları).
+// Workers Builds ayarı: build komutu `npm run build`, deploy komutu `npx wrangler deploy`.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "uclergnlts-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
